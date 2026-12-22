@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "last_updated": "2026-12-01",
+  "version": 16,
+  "last_updated": "2026-12-22",
   "min_app_version": "1.0.0",
   "files": {
     "insights": "insights.json",
